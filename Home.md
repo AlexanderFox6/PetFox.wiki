@@ -1,6 +1,7 @@
 Welcome to the PetFox wiki!
 
 # Token Types:
-* Lorem ipsum - yes
-* dolor sit amet - yes
-* consectetur adipiscing - yes
+* Data Tokens - 
+* Identifier Tokens - 
+* Keyword Tokens - 
+* Operator Tokens - 
