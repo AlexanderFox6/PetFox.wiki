@@ -1,6 +1,6 @@
 # Defining & Modifying Variables:
  To create variables you can use the keyword pet followed by the variable name, a singular equal sign for assignment, and finally the desired initial value. Creating strings works the same way but the value will be wrapped in **single quotes**: <br>
-`pet changingNum = 17` `pet changingString = 'Hello Everyone'`<br>
+`pet changingNum = 17` `pet changingString = 'Hello Everyone'`<br><br>
 To modify the value of a variable, simply state the variable name, a singular equal sign for reassignment, and finally the new value: <br>
 `changingNum = 25`
 
