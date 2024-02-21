@@ -3,7 +3,7 @@
 * IDENTIFIER - names of variables
 * KEYWORD - words with specific functions like for, if, pet, fox, etc
 * ASSIGN - = used for assigning value
-* ARITHMETIC_OP - mathematical operators like +-*/
+* MATH_OP - mathematical operators like +-*/
 * COMPARISON_OP - comparison operators like < > == !=
 * LOGICAL_OP - logical operators like and or not
 * SEPARATOR - specifically the :
