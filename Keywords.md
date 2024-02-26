@@ -2,9 +2,8 @@
 * WHILE
 * ELSE
 * FOR
-* PET
-** used for variables
-* FOX
-* GLORP
+* PET (for creating variables)
+* FOX (for defining constants)
+* GLORP (for creating functions)
 * PRINT
 * RETURN
