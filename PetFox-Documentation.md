@@ -13,6 +13,7 @@ pet changingString = 'Hello Everyone'
 ```
 <br>
 To modify the value of a variable, simply state the variable name, a singular equal sign for reassignment, and finally the new value: <br>
+
 ```
 changingNum = 24
 ```
