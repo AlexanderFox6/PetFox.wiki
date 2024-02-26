@@ -8,3 +8,5 @@
 * LOGICAL_OP - logical operators like and or not
 * SEPARATOR - specifically the :
 * STRING - for strings
+* LPAREN - for left parentheses
+* RPAREN - for right parentheses
