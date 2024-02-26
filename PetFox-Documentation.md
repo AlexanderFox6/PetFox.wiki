@@ -18,3 +18,35 @@ To create a constant or unchanging value you can use the keyword `fox` followed 
 fox unchangingNum = 1750 
 fox unchangingString = 'Hello World'
 ```
+
+***
+
+# Defining & Calling a Function:
+Creating a function in the PetFox language is done with the keyword glorp followed by the function name and a pair or parenthesis containing optional function parameters. To call a function use the name of the function followed by a pair of parenthesis and include the parameters comma separated if needed. <br>
+### Example:
+```
+glorp message():
+    print('A message for you')
+
+glorp add(num1, num2):
+    return num1 + num2
+
+message()
+add(1,2)
+```
+### Result:
+```
+A message for you
+3
+```
+
+***
+
+# Comments
+To leave an inline comment, use the // notation. <br>
+### Example:
+```
+*Some Code*
+//inline comment that will be ingored
+*Some more Code*
+```
