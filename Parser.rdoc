@@ -1,4 +1,4 @@
-# Grammar Rules:
+= Grammar Rules:
 ---
 ## Basic Arithmetic
 
