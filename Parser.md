@@ -61,5 +61,5 @@ expression : FRZ LPAREN IDENTIFIER ASSIGN expression SEMICOLON expression SEMICO
 ---
 ## Error Handling
 
-*Syntax Error: Syntax error in input! (Error handling for parsing issues)
+* Syntax Error: Syntax error in input! (Error handling for parsing issues)
 ---
