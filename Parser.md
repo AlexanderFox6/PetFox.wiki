@@ -44,7 +44,7 @@ expression : FRZ LPAREN IDENTIFIER ASSIGN expression SEMICOLON expression SEMICO
 ```
 
 ---
-##Function and Identifier Handling
+## Function and Identifier Handling
 
 * Function Definition: expression : FLORP IDENTIFIER LPAREN parameter_list RPAREN LCURLY statement RCURLY
 * Function Call: expression : IDENTIFIER LPAREN function_call_args RPAREN
@@ -59,6 +59,6 @@ expression : FRZ LPAREN IDENTIFIER ASSIGN expression SEMICOLON expression SEMICO
 * Identifier: factor : IDENTIFIER
 
 ---
-##Error Handling
+## Error Handling
 
 *Syntax Error: Syntax error in input! (Error handling for parsing issues)
