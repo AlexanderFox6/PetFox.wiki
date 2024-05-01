@@ -1,57 +1,64 @@
 # Grammar Rules:
+---
+## Basic Arithmetic
 
-def p_expression_plus(p):
-    'expression : expression PLUS term'
-    p[0] = ('+', p[1], p[3])
+* Addition: expression : expression PLUS term
+* Subtraction: expression : expression MINUS term
+* Multiplication: term : term TIMES factor
+* Division: term : term DIVIDE factor
 
+---
+## Comparison Operators
 
-def p_expression_minus(p):
-    'expression : expression MINUS term'
-    p[0] = ('-', p[1], p[3])
+* Greater Than: expression : expression GREATER_THAN term
+* Greater Than or Equal: expression : expression GREATER_THAN_EQUAL term
+* Less Than: expression : expression LESS_THAN term
+* Less Than or Equal: expression : expression LESS_THAN_EQUAL term
+* Equal To: expression : expression EQUAL_TO term
+* Not Equal To: expression : expression NOT_EQUAL_TO term
 
+---
+## Logical Operations
 
-def p_expression_term(p):
-    'expression : term'
-    p[0] = p[1]
+* Logical AND: expression : expression AND expression
+* Logical OR: expression : expression OR expression
+* Logical NOT: expression : NOT expression
 
-def p_expression_function_call(p):
-    'expression : IDENTIFIER LPAREN expression RPAREN'
-    p[0] = ('function_call', p[1], p[3])
+---
+## Control Structures
+ 
+* If-Else:
+```
+expression : ILF LPAREN expression RPAREN LCURLY expression RCURLY ELZ LCURLY expression RCURLY
+expression : ILF LPAREN expression AND expression RPAREN LCURLY expression RCURLY ELZ LCURLY expression RCURLY
+expression : ILF LPAREN expression OR expression RPAREN LCURLY expression RCURLY ELZ LCURLY expression RCURLY
+```
+* While Loop:
+```
+expression : WHILK LPAREN expression RPAREN LCURLY multiline_code RCURLY
+```
+*For Loop:
+```
+expression : FRZ LPAREN IDENTIFIER ASSIGN expression SEMICOLON expression SEMICOLON expression RPAREN LCURLY multiline_code RCURLY
 
+```
 
-def p_term_times(p):
-    'term : term TIMES factor'
-    p[0] = ('*', p[1], p[3])
+---
+##Function and Identifier Handling
 
+* Function Definition: expression : FLORP IDENTIFIER LPAREN parameter_list RPAREN LCURLY statement RCURLY
+* Function Call: expression : IDENTIFIER LPAREN function_call_args RPAREN
+* Identifier Handling: expression : IDENTIFIER ASSIGN expression
 
+---
+## Miscellaneous
 
-def p_term_divide(p):
-    'term : term DIVIDE factor'
-    p[0] = ('/', p[1], p[3])
+* Parentheses for Grouping: factor : LPAREN expression RPAREN
+* Handling Numbers and Identifiers:
+* Number: factor : NUMBER
+* Identifier: factor : IDENTIFIER
 
+---
+##Error Handling
 
-def p_term_factor(p):
-    'term : factor'
-    p[0] = p[1]
-
-
-def p_factor_number(p):
-    'factor : NUMBER'
-    p[0] = ('number', p[1])
-
-
-def p_factor_expr(p):
-    'factor : LPAREN expression RPAREN'
-    p[0] = p[2]
-
-# Error rule for syntax errors
-
-
-def p_error(p):
-    if p:
-        print(
-            f"Syntax error at line {p.lineno} with token {p.type}: {p.value}")
-    else:
-        print("Syntax error: Unexpected end of input or unknown token")
-
-
+*Syntax Error: Syntax error in input! (Error handling for parsing issues)
