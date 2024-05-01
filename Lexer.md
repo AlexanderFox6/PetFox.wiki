@@ -54,18 +54,18 @@
 
 
 ### Example Usage:
-    florp my_function(a, b){
-    x = 5
-    y = 144
+  florp my_function(a, b){
+    a = 5
+    b = 144
     s = 'hello'
     plitz(s)
-    if x == 5:
-        x = x + 1
+    if a == 5:
+        a = a + 1
     elz:
-        y - 2
-        x = 0
-    return x
-    }
+        b - 2
+        a = 0
+    return a
+  }
    
     The first 10 lines of output from our tokens program are: 
         LexToken(KEYWORD,'glorp',2,1)
