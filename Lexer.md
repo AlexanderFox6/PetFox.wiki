@@ -1,73 +1,71 @@
 ### Tokens:
-    NUMBER - Floats or INtegers
-    IDENTIFIER - Used for naming variables or functions
-    KEYWORD - Special function in the PetFox language. for example if, pet, fox, glorp, print()
-    ASSIGN - single equal sign for assignment
-    MATH_OP - Mathematical operators like +, -, *, /, %
-    COMPARISON_OP - Used for comparing values such as !=, ==, <, >=, etc
-    LOGICAL_OP - Logical operators and, or, not
-    SEPARATOR - : or , used to separate values
-    STRING - Words encased in a set of single parenthesis
-    LPAREN - Left Parenthesis
-    RPAREN - Right Parenthesis
+    NUMBER                    0-7 (base 8)
+    PLUS                      +
+    MINUS                     -
+    TIMES                     *
+    DIVIDE                    /
+    LPAREN                    (
+    RPAREN                    )
+    OCTAL_NUMBER              used to convert a non base 8 num to base 8
+    KEYWORD                   ilf|elz|whilk etc.
+    NEWLINE                   \n
+    COMMENT                   //
+    STRING        
+    GREATER_THAN              >
+    LESS_THAN                 <
+    GREATER_THAN_EQUAL        >=
+    LESS_THAN_EQUAL           <=
+    EQUAL_TO                  ==
+    NOT_EQUAL_TO              !=
+    AND                       &&
+    OR                        ||
+    NOT                       !
+    LCURLY                    {
+    RCURLY                    }
+    SEMICOLON                 ;
+    COMMA                     ,
+    DOT                       .
+    COLON                     : 
+    CARET                     ^
+    FORWARD_SLASH             /
+    PLUS_EQUALS               +=
+    MINUS_EQUALS              -=
+    TIMES_EQUALS              *=
+    DIVIDE_EQUALS             /=
+    MODULO_EQUALS             %=
+    CARET_EQUALS              ^=
+    INCREMENT                 ++
+    DECREMENT                 --
 
 ### Keywords:
-    if
-    else
-    while
-    for
-    pet - defining variables
-    fox - defining constants
-    glorp - defining functions
-    print
-    return
+    PLITZ                # 'print' keyword
+    IDENTIFIER           # identifier token
+    ILF                  # 'if' keyword
+    ELZ                  # 'else' keyword
+    WHILK                # 'while' keyword
+    FRZ                  # 'for' keyword
+    RETURN               # 'return' keyword
+    ELIL                 # 'elif' keyword
+    FLORP                # 'function' keyword
+    statements           # 'statements' keyword
 
-    The keyword, pet, is used for creating variables
-    The keyword, fox, is used for defining constants
     The keyword, glorp, is used for function definitions
 
 
-### Rules:
-    Keywords:
-    def t_KEYWORD(t):
-        r'(if|else|while|for|pet|fox|glorp|print|return)\b'
-        t.type = keywords.get(t.value, 'IDENTIFIER')
-        return t
-
-    Strings:
-    def t_STRING(t):
-        r"'[^']*'"
-        t.value = t.value[1:-1]
-        return t
-
-    Comments:
-    def t_COMMENT(t):
-        r"//.*"
-        pass
-
-    New Lines:
-    def t_newline(t):
-        r'\n+'
-        t.lexer.lineno += len(t.value)
-
-    Error Handling:
-    def t_error(t):
-        print(f"Illegal character '{t.value[0]}'")
-        t.lexer.skip(1)
 
 ### Example Usage:
-    glorp my_function(a, b):
-    pet x = 5
-    fox unchanging = 144
-    pet s = 'hello'
-    print(s)
+    glorp my_function(a, b){
+    x = 5
+    y = 144
+    s = 'hello'
+    plitz(s)
     if x == 5:
         x = x + 1
-    else:
+    elz:
         y - 2
         x = 0
     return x
-
+    }
    
     The first 10 lines of output from our tokens program are: 
         LexToken(KEYWORD,'glorp',2,1)
