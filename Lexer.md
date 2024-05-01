@@ -54,6 +54,7 @@
 
 
 ### Example Usage:
+```
   florp my_function(a, b){
     a = 5
     b = 144
@@ -66,7 +67,7 @@
         a = 0
     return a
   }
-   
+```   
     The first 10 lines of output from our tokens program are: 
         LexToken(KEYWORD,'glorp',2,1)
         LexToken(IDENTIFIER,'my_function',2,7)
