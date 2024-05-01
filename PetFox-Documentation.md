@@ -21,7 +21,26 @@ num = num + 5
 
 ---
 
-# Function Definition
+# Defining & Calling a Function:
+Creating a function in the PetFox language is done with the keyword glorp followed by the function name and a pair or parenthesis containing optional function parameters. To call a function use the name of the function followed by a pair of parenthesis and include the parameters comma separated if needed. <br>
+### Example:
+```
+florp message(){
+    print('A message for you')
+}
+
+florp add(num1, num2){
+    return num1 + num2
+}
+
+message()
+add(1,2)
+```
+### Result:
+```
+A message for you
+3
+```
 
 ---
 
