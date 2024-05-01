@@ -3,6 +3,38 @@
 * Strings are denoted by single quotes only (double quotes do not exist)
 * Numbers can be integers or floats
 
+---
+
+# Variable Declaration
+
+---
+
+# Function Definition
+
+---
+
+# Conditionals
+
+---
+
+# Loops
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ***
 
 # Defining & Modifying Variables:
