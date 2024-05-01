@@ -1,6 +1,6 @@
 = Grammar Rules:
 ---
-## Basic Arithmetic
+== Basic Arithmetic
 
 * Addition: expression : expression PLUS term
 * Subtraction: expression : expression MINUS term
