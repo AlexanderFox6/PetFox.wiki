@@ -1,5 +1,5 @@
 # General:
-* Code grouping is indentation based
+* Code grouping is bracket based
 * Strings are denoted by single quotes only (double quotes do not exist)
 * Numbers can be integers or floats
 
