@@ -63,3 +63,5 @@ expression : FRZ LPAREN IDENTIFIER ASSIGN expression SEMICOLON expression SEMICO
 
 * Syntax Error: Syntax error in input! (Error handling for parsing issues)
 ---
+
+# BNF
