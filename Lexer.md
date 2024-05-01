@@ -54,7 +54,7 @@
 
 
 ### Example Usage:
-    glorp my_function(a, b){
+    florp my_function(a, b){
     x = 5
     y = 144
     s = 'hello'
