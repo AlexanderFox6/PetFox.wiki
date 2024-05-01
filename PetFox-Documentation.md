@@ -5,7 +5,19 @@
 
 ---
 
-# Variable Declaration
+# Defining & Modifying Variables:
+ To create variables, no keyword is necessary. Simply list the variable identifier followed by a singular equal sign for assignment, and then list desired initial value. Creating strings works the same way but the value will be wrapped in **single quotes**: <br>
+```js
+num = 17 
+string = 'Hello Everyone'
+```
+<br>
+To modify the value of a variable, simply state the variable name, a singular equal sign for reassignment, and finally the new value: <br>
+
+```
+num = 24
+num = num + 5
+```
 
 ---
 
