@@ -26,7 +26,7 @@ Creating a function in the PetFox language is done with the keyword glorp follow
 ### Example:
 ```
 florp message(){
-    print('A message for you')
+    plitz('A message for you')
 }
 
 florp add(num1, num2){
