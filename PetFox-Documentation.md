@@ -93,6 +93,46 @@ ilf(1<2){
 
 # Loops
 
+PetFox supports For loops and While loops. However, PetFox uses the frz and whilk keywords rather than the traditional for and while.
+
+## Frz Loops
+
+Frz loops follow a similar format to that of Java going frz keyword, left parenthesis, variable assignment, semi colon, condition, semi colon, increment, right parenthesis, followed by curly brackets with executable code within.
+ex:
+```
+frz(i=0; i < 5; i++){
+   *some code*
+}
+```
+and nested loops:
+```
+frz(i=0; i < 5; i++){
+   frz(j=0; j < 3; j++){
+      *some code*
+   }
+}
+```
+
+## Whilk Loops
+
+Whilk loops follow a similar format to that of other languages going whilk keyword, left parenthesis, conditoin, right parenthesis, followed by curly brackets with executable code within.
+ex:
+```
+whilk(i < 5){
+   i++
+   *some code*
+}
+```
+and nested loops:
+```
+whilk(i < 5){
+   whilk(j < 3){
+      j++
+      *some code*
+   }
+   i++
+}
+```
 ---
 
 
