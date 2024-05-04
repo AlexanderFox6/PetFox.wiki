@@ -46,6 +46,49 @@ A message for you
 
 # Conditionals
 
+Using conditional statements in PetFox requires the use of the ilf (if in most other languages) keyword, and supports different forms of conditionals including open ilfs:
+```
+ilf(1<2){
+*do something*
+}
+ilf(2<3){
+*do something*
+}
+ilf(5<1){
+*do something*
+}
+
+```
+Normal paired ilf elz (else):
+```
+ilf(2<3){
+*do something*
+}elz{
+*do something else*
+}
+```
+ilf, elil (normally elif or else if), elz:
+```
+ilf(5<3){
+*do something*
+}elil(3<5){
+*do another thing*
+}elz{
+*do something else*
+}
+```
+
+Nested conditionals:
+```
+ilf(1<2){
+   ilf(2<3){
+      ilf(5<1){
+         *do something*
+      }
+   }
+}
+
+```
 ---
 
 # Loops
