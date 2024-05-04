@@ -135,21 +135,6 @@ whilk(i < 5){
 ```
 ---
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Comments:
 To leave an inline comment, use the // notation. <br>
 ### Example:
